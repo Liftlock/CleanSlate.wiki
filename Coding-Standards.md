@@ -92,7 +92,7 @@ All files are required to have the following header comment block immediately fo
 
 ... 
 ```
-** When you modify a source file, you are expected to update this header comment block (Modified By: Last Update: / etc) Feel free to expand as needed for changes. ** 
+**When you modify a source file, you are expected to update this header comment block (Modified By: Last Update: / etc) Feel free to expand as needed for changes.**
 
 
 ### Comment Style
