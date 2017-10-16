@@ -8,22 +8,25 @@
 
 **The syntax above should be formatted like this:**
 
-<br>**`Example`**
+<br>**`Example-Code`**
 ```
-
-```
-
-<br>**`Code`**
-```
-
+///<example>
+///<code>
+///This is how an example-code tag should be set up.
+///</code>
+///</example>
 ```
 
 <br>**`Summary`**
 ```
-
+///<summary>
+///This is how a summary tag should be set up.
+///</summary>
 ```
 
 <br>**`Param`**
 ```
-
+///<param name="paramtag">
+///This is how a parameter tag should be set up.
+///</param>
 ```
