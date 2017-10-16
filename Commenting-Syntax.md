@@ -1,8 +1,7 @@
 # Commenting Syntax
 **Currently CleanSlate supports the following Markdown Syntax:**
 
-> Example <br>
-> Code <br>
+> Example-Code <br>
 > Summary <br>
 > Param <br>
 
