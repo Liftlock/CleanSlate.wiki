@@ -1,6 +1,6 @@
 # Using CleanSlate
 
-## Current Commands
+## Generation through Commands
 ### CleanSlate Generate 
   - Generates the markdown document of  the current file you have open in text editor.
 ### CleanSlate GenerateProj
@@ -10,6 +10,11 @@
 ### CleanSlate ShowPath
   - Shows the path that is currently set as default output path.
 ### Show Comment Coverage
-  - Displays on status bar of VSCode of how many of functions are not commented.
+  - Displays on status bar of VSCode of how many functions are not commented.
 ### Hide Comment Coverage
   - Hides the display on status bar of VSCode.
+***
+
+## Generation through UI
+![CleanSlate Icon](https://imgur.com/D0tyoaf)
+Clicking on this icon on the status bar will produce a single markdown document.
