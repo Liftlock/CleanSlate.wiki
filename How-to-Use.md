@@ -16,5 +16,5 @@
 ***
 
 ## Generation through UI
-![CleanSlate Icon](https://imgur.com/D0tyoaf)
+![](https://media.discordapp.net/attachments/310468964637605889/369941367452991489/unknown.png)<br>
 Clicking on this icon on the status bar will produce a single markdown document.
