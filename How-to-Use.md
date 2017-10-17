@@ -1,11 +1,11 @@
 # Using CleanSlate
 
 ## Current Commands
-- CleanSlate Generate 
+CleanSlate Generate 
   - Generates the markdown document of  the current file you have open in text editor.
-- CleanSlate GenerateProj
+CleanSlate GenerateProj
   - Generates markdown documents for all files in a project.
-- CleanSlate ChangePath
+CleanSlate ChangePath
   - Change path to where you would like to produce markdown document.
-- CleanSlate ShowPath
-  - Shows the path that is currently set as default output path.
+### CleanSlate ShowPath
+Shows the path that is currently set as default output path.
