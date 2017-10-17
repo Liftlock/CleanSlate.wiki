@@ -10,6 +10,6 @@
 ### CleanSlate ShowPath
   - Shows the path that is currently set as default output path.
 ### Show Comment Coverage
-  - Displays on status bar of VSCode of how many of methods/functions are not commented.
+  - Displays on status bar of VSCode of how many of functions are not commented.
 ### Hide Comment Coverage
   - Hides the display on status bar of VSCode.
