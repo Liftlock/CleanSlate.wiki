@@ -35,8 +35,5 @@
 
 <br>**`Returns`**
 ```
-///<returns>Returns zero<returns>
-///function returnSomething() {
-///    return 0;
-/// }
+///<returns>Explains what the function/method returns.<returns>
 ```
