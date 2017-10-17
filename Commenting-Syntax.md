@@ -10,8 +10,9 @@
 <br>**`Example-Code`**
 ```
 ///<example>
+///This line would be where you place an explanation of the code tag.
 ///<code>
-///This is how an example-code tag should be set up.
+///This line is where you'd place your code.
 ///</code>
 ///</example>
 ```
