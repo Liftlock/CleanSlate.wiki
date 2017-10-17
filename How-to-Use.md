@@ -8,4 +8,4 @@
 ### CleanSlate ChangePath
   - Change path to where you would like to produce markdown document.
 ### CleanSlate ShowPath
-Shows the path that is currently set as default output path.
+  - Shows the path that is currently set as default output path.
