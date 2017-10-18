@@ -17,5 +17,5 @@
 
 ## Generation through UI
 ![](https://media.discordapp.net/attachments/310468964637605889/369941367452991489/unknown.png)<br>
-![](https://imgur.com/a/bPO3a)
+![test](https://imgur.com/a/bPO3a)
 Clicking on this icon on the status bar will produce a single markdown document.
