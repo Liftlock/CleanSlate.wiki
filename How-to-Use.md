@@ -16,5 +16,5 @@
 ***
 
 ## Generation through UI
-![](https://i.imgur.com/0jWEfB6.png)<br>
+![](https://shiftay.github.io/slate/images/statusBar.png)<br>
 Clicking on the clipboard icon on the status bar will produce a single markdown document.
