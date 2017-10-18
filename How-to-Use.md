@@ -16,5 +16,5 @@
 ***
 
 ## Generation through UI
-![](https://imgur.com/a/bPO3a)
+![hello](https://imgur.com/a/bPO3a)
 Clicking on this icon on the status bar will produce a single markdown document.
