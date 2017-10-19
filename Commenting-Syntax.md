@@ -41,7 +41,7 @@
 ---
 # Suggestions
 
-We suggest using a VSCode extension named, C# XML Documentation Comments created by Keisuke Kato, whose source can be found [here](https://github.com/k--kato/vscode-docomment)
+We suggest using a VSCode extension named, C# XML Documentation Comments created by Keisuke Kato, whose source can be found [here](https://github.com/k--kato/vscode-docomment). This extension helps you easily create XML style comments with a few strokes of your keyboard.
 
 For best results, a full comment block would look something along the lines of:
 ```
