@@ -37,3 +37,24 @@
 ```
 ///<returns>Explains what the function/method returns.<returns>
 ```
+
+---
+# Suggestions
+
+We suggest using a VSCode extension named, C# XML Documentation Comments created by Keisuke Kato, whose source can be found [here](https://github.com/k--kato/vscode-docomment)
+
+For best results, a full comment block would look something along the lines of:
+```
+/// <summary>
+/// Description of what this method accomplishes, and any information regarding it.
+/// </summary>
+/// <param name="x"> Description of the parameter </param>
+/// <param name="y"> Description of the parameter </param>
+/// <returns> Description of the return value </returns>
+/// <example>
+/// Talk about the code block
+/// <code>
+/// Insert code block here
+/// </code>
+/// </example>
+```
